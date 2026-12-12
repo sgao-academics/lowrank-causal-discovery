@@ -1,0 +1,40 @@
+edge_list.csv : C:\Users\高帅东\Desktop\JGenet_OralCancer_Submission\analysis\checkpoints\edge_list.csv
+rows          : 28247
+columns       : source_gene, target_gene, weight, source
+
+edges per source (file order is TRRUST first, estimator last):
+   discovered              18972   first at row 9275
+   TRRUST                   8427   first at row 0
+   pathway_Cell Cycle        150   first at row 8427
+   pathway_DNA Repair        102   first at row 8628
+   pathway_RTK                72   first at row 9082
+   pathway_Epigenetics        69   first at row 9013
+   pathway_PI3K/mTOR          56   first at row 8730
+   pathway_RAS/MAPK           56   first at row 8786
+   pathway_Apoptosis          51   first at row 8577
+   pathway_Metastasis         47   first at row 9169
+   pathway_NOTCH              41   first at row 8972
+   pathway_WNT                40   first at row 8867
+   pathway_NF-kB              37   first at row 8907
+   pathway_Metabolism         30   first at row 9236
+   pathway_TGF-beta           28   first at row 8944
+   pathway_JAK/STAT           25   first at row 8842
+   pathway_Immune             20   first at row 9216
+   pathway_Hypoxia            15   first at row 9154
+   crosstalk                   9   first at row 9266
+
+repeated ORDERED pairs        : 0
+gene pairs in BOTH orientations: 742
+
+discovered edges               : 18972
+TRRUST edges                   : 8427
+shared gene pairs (undirected) : 104   <- the 104 of the manuscript
+of those, arrow agrees         : 0   <- the 0 of the manuscript
+of those, arrow opposes        : 104
+
+If the file had never been deduplicated, about half of the 104 shared pairs
+(52) would carry the curated arrow, because 50.0 per cent is the agreement
+seen in the one run where overlaps were counted before any drop.  Observed: 0.
+So an estimator edge survives only where its arrow differs from the curated
+one, and none of the survivors can agree -- the 0 is a property of the
+assembly, not a measurement of direction.

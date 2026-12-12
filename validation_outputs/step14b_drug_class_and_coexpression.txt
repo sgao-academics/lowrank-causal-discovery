@@ -1,0 +1,67 @@
+=== A. is GDSC_DATASET.csv an independent screen? ===
+overlapping cell-line x drug records: 254611
+AUC values identical: 95.1%
+drug IDs: GDSC2 295, GDSC_DATASET 295, shared 295
+=> the second file is a renamed copy of the same screen, not an independent one.
+
+expression matrix: 1684 lines x 10 core genes
+drugs with >=20 lines: 286   (rho<0 = core-high more sensitive)
+panel-wide: 41% of drugs have rho<0; median rho +0.046
+
+=== B. pathway-class contrast (split rule: "signaling" in PATHWAY_NAME) ===
+all lines / AUC            signalling n=76 median +0.000 | other n=210 median +0.071 | diff -0.070
+                           MWU p=1.36e-03   permutation p=0.0074
+head-and-neck subset: drugs tested=272 lines=25
+H&N lines / AUC            signalling n=72 median +0.057 | other n=200 median +0.077 | diff -0.019
+                           MWU p=1.84e-01   permutation p=0.1732
+all lines / LN_IC50        signalling n=76 median +0.195 | other n=210 median +0.251 | diff -0.056
+                           MWU p=1.33e-07   permutation p=0.0000
+
+-- every pathway class, so the split is auditable --
+  JNK and p38 signaling            SIG  n= 2  median -0.176  sensitive 100%
+  WNT signaling                    SIG  n= 9  median -0.111  sensitive  56%
+  ERK MAPK signaling               SIG  n=13  median -0.103  sensitive  92%
+  EGFR signaling                   SIG  n= 7  median -0.092  sensitive  57%
+  Chromatin histone methylation         n=12  median -0.076  sensitive  67%
+  Chromatin histone acetylation         n=10  median -0.026  sensitive  50%
+  Hormone-related                       n= 4  median -0.015  sensitive  75%
+  Other                                 n=28  median -0.008  sensitive  50%
+  Metabolism                            n= 6  median -0.008  sensitive  50%
+  Other, kinases                        n=22  median +0.006  sensitive  50%
+  Unclassified                          n=34  median +0.010  sensitive  50%
+  PI3K/MTOR signaling              SIG  n=26  median +0.021  sensitive  35%
+  RTK signaling                    SIG  n=12  median +0.033  sensitive  42%
+  Cytoskeleton                          n= 5  median +0.042  sensitive  20%
+  Protein stability and degradation      n= 9  median +0.050  sensitive  22%
+  Chromatin other                       n=10  median +0.093  sensitive  30%
+  ABL signaling                    SIG  n= 1  median +0.095  sensitive   0%
+  Genome integrity                      n=13  median +0.098  sensitive  23%
+  DNA replication                       n=20  median +0.106  sensitive  25%
+  Apoptosis regulation                  n=13  median +0.111  sensitive  23%
+  p53 pathway                           n= 4  median +0.116  sensitive  25%
+  IGF1R signaling                  SIG  n= 6  median +0.117  sensitive  17%
+  Mitosis                               n= 7  median +0.181  sensitive   0%
+  Cell cycle                            n=13  median +0.238  sensitive   8%
+
+=== C. does the drug target track the programme in expression? ===
+distinct drug targets: 234, of which measurable: 128
+target co-expression with core score: median +0.045, IQR [-0.044, +0.187], range [-0.301, +0.530]
+drugs with a measurable target: 152
+Spearman(target co-expression, drug rho) = +0.018  (p = 8.3e-01)
+  negative => the more a drug's target tracks the programme, the more sensitive a core-high line is
+null (matched-expression-level target reshuffle, 1000x): median -0.017, 95% [-0.199, +0.176], p=0.646
+
+-- named kinases: does the kinase itself track the programme? --
+  SRC     co-expression +0.041   percentile 48%
+  EGFR    co-expression -0.077   percentile 20%
+  ERBB2   co-expression +0.014   percentile 42%
+  SYK     co-expression +0.085   percentile 59%
+  BRAF    co-expression +0.083   percentile 58%
+  IGF1R   co-expression +0.237   percentile 82%
+  PDGFRB  co-expression -0.015   percentile 32%
+  KDR     co-expression +0.066   percentile 52%
+  MCL1    co-expression -0.301   percentile 0%
+  BCL2    co-expression +0.298   percentile 88%
+  HDAC1   co-expression +0.277   percentile 85%
+  CDK1    co-expression +0.074   percentile 55%
+  PLK1    co-expression -0.174   percentile 6%

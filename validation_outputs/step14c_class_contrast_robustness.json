@@ -1,0 +1,198 @@
+{
+ "promiscuity": {
+  "spearman_k_rho": 0.11182375142241748,
+  "p": 0.05892437750234807,
+  "strata": [
+   {
+    "stratum": "k=1",
+    "n_sig": 34,
+    "n_other": 109,
+    "diff": -0.07903077894876065,
+    "p": 0.015758916248213482
+   },
+   {
+    "stratum": "k=2-3",
+    "n_sig": 38,
+    "n_other": 47,
+    "diff": -0.09635908849036176,
+    "p": 0.012523606580189186
+   },
+   {
+    "stratum": "k>=4",
+    "n_sig": 4,
+    "n_other": 16,
+    "diff": -0.09136108778439889,
+    "p": 0.0887512899896801
+   }
+  ],
+  "residualised_diff": -0.0894380721640653,
+  "residualised_p": 0.00011669306192552915
+ },
+ "lineage": {
+  "spearman_panel_vs_adj": 0.771071547194782,
+  "contrast_adj": {
+   "n_sig": 76,
+   "median_sig": 0.4677637525348134,
+   "n_other": 210,
+   "median_other": 0.47998448725972864,
+   "diff": -0.01222073472491525,
+   "mwu_p": 0.054983187188635735,
+   "perm_p": 0.05
+  },
+  "contrast_raw_same_subset": {
+   "n_sig": 76,
+   "median_sig": 0.00027995114743348064,
+   "n_other": 210,
+   "median_other": 0.07057948813462464,
+   "diff": -0.07029953698719116,
+   "mwu_p": 0.0013569482753025156,
+   "perm_p": 0.0064
+  }
+ },
+ "classes_adj": [
+  {
+   "pathway": "ERK MAPK signaling",
+   "signalling": true,
+   "n": 13,
+   "median_rho_adj": 0.437750861675813
+  },
+  {
+   "pathway": "WNT signaling",
+   "signalling": true,
+   "n": 9,
+   "median_rho_adj": 0.4425568630744606
+  },
+  {
+   "pathway": "JNK and p38 signaling",
+   "signalling": true,
+   "n": 2,
+   "median_rho_adj": 0.4429430745752174
+  },
+  {
+   "pathway": "EGFR signaling",
+   "signalling": true,
+   "n": 7,
+   "median_rho_adj": 0.45246399734047116
+  },
+  {
+   "pathway": "Chromatin histone methylation",
+   "signalling": false,
+   "n": 12,
+   "median_rho_adj": 0.45871889361938545
+  },
+  {
+   "pathway": "Protein stability and degradation",
+   "signalling": false,
+   "n": 9,
+   "median_rho_adj": 0.46197774160091276
+  },
+  {
+   "pathway": "Apoptosis regulation",
+   "signalling": false,
+   "n": 13,
+   "median_rho_adj": 0.46873160389641655
+  },
+  {
+   "pathway": "Other",
+   "signalling": false,
+   "n": 28,
+   "median_rho_adj": 0.46906286962462584
+  },
+  {
+   "pathway": "DNA replication",
+   "signalling": false,
+   "n": 20,
+   "median_rho_adj": 0.47055464616286413
+  },
+  {
+   "pathway": "Chromatin histone acetylation",
+   "signalling": false,
+   "n": 10,
+   "median_rho_adj": 0.4722083493335336
+  },
+  {
+   "pathway": "Cytoskeleton",
+   "signalling": false,
+   "n": 5,
+   "median_rho_adj": 0.47255345079361927
+  },
+  {
+   "pathway": "Hormone-related",
+   "signalling": false,
+   "n": 4,
+   "median_rho_adj": 0.4746390677763831
+  },
+  {
+   "pathway": "Genome integrity",
+   "signalling": false,
+   "n": 13,
+   "median_rho_adj": 0.4807224453822409
+  },
+  {
+   "pathway": "Unclassified",
+   "signalling": false,
+   "n": 34,
+   "median_rho_adj": 0.48239396498672976
+  },
+  {
+   "pathway": "PI3K/MTOR signaling",
+   "signalling": true,
+   "n": 26,
+   "median_rho_adj": 0.48273059211991637
+  },
+  {
+   "pathway": "Chromatin other",
+   "signalling": false,
+   "n": 10,
+   "median_rho_adj": 0.4829398957167762
+  },
+  {
+   "pathway": "Other, kinases",
+   "signalling": false,
+   "n": 22,
+   "median_rho_adj": 0.48787790073319914
+  },
+  {
+   "pathway": "Metabolism",
+   "signalling": false,
+   "n": 6,
+   "median_rho_adj": 0.4879527781581261
+  },
+  {
+   "pathway": "RTK signaling",
+   "signalling": true,
+   "n": 12,
+   "median_rho_adj": 0.48807149563466934
+  },
+  {
+   "pathway": "ABL signaling",
+   "signalling": true,
+   "n": 1,
+   "median_rho_adj": 0.49143562942453495
+  },
+  {
+   "pathway": "p53 pathway",
+   "signalling": false,
+   "n": 4,
+   "median_rho_adj": 0.4918886959364991
+  },
+  {
+   "pathway": "IGF1R signaling",
+   "signalling": true,
+   "n": 6,
+   "median_rho_adj": 0.5124813585475223
+  },
+  {
+   "pathway": "Mitosis",
+   "signalling": false,
+   "n": 7,
+   "median_rho_adj": 0.5197189503458743
+  },
+  {
+   "pathway": "Cell cycle",
+   "signalling": false,
+   "n": 13,
+   "median_rho_adj": 0.534331189531116
+  }
+ ]
+}

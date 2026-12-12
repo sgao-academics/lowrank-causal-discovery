@@ -1,0 +1,225 @@
+{
+ "A_file_identity": {
+  "overlap_records": 254611,
+  "identical_auc_frac": 0.950685555612287
+ },
+ "B_all": {
+  "n_sig": 76,
+  "median_sig": 0.00027995114743348064,
+  "n_other": 210,
+  "median_other": 0.07057948813462464,
+  "diff": -0.07029953698719116,
+  "mwu_p": 0.0013569482753025156,
+  "perm_p": 0.0074
+ },
+ "B_hn": {
+  "n_sig": 72,
+  "median_sig": 0.05739130434782608,
+  "n_other": 200,
+  "median_other": 0.07683634992458521,
+  "diff": -0.019445045576759135,
+  "mwu_p": 0.18365363461760414,
+  "perm_p": 0.1732
+ },
+ "B_ic50": {
+  "n_sig": 76,
+  "median_sig": 0.19545871742122434,
+  "n_other": 210,
+  "median_other": 0.25110028973068954,
+  "diff": -0.055641572309465204,
+  "mwu_p": 1.3286270485651779e-07,
+  "perm_p": 0.0
+ },
+ "B_classes": [
+  {
+   "pathway": "JNK and p38 signaling",
+   "n": 2,
+   "median_rho": -0.17628689907896333,
+   "frac_sensitive": 1.0,
+   "signalling": true
+  },
+  {
+   "pathway": "WNT signaling",
+   "n": 9,
+   "median_rho": -0.11122134963027515,
+   "frac_sensitive": 0.5555555555555556,
+   "signalling": true
+  },
+  {
+   "pathway": "ERK MAPK signaling",
+   "n": 13,
+   "median_rho": -0.10267864746132367,
+   "frac_sensitive": 0.9230769230769231,
+   "signalling": true
+  },
+  {
+   "pathway": "EGFR signaling",
+   "n": 7,
+   "median_rho": -0.09227316635375565,
+   "frac_sensitive": 0.5714285714285714,
+   "signalling": true
+  },
+  {
+   "pathway": "Chromatin histone methylation",
+   "n": 12,
+   "median_rho": -0.07641186356436896,
+   "frac_sensitive": 0.6666666666666666,
+   "signalling": false
+  },
+  {
+   "pathway": "Chromatin histone acetylation",
+   "n": 10,
+   "median_rho": -0.02624075008851493,
+   "frac_sensitive": 0.5,
+   "signalling": false
+  },
+  {
+   "pathway": "Hormone-related",
+   "n": 4,
+   "median_rho": -0.015422307059409246,
+   "frac_sensitive": 0.75,
+   "signalling": false
+  },
+  {
+   "pathway": "Other",
+   "n": 28,
+   "median_rho": -0.007961121463096061,
+   "frac_sensitive": 0.5,
+   "signalling": false
+  },
+  {
+   "pathway": "Metabolism",
+   "n": 6,
+   "median_rho": -0.0075961781438582815,
+   "frac_sensitive": 0.5,
+   "signalling": false
+  },
+  {
+   "pathway": "Other, kinases",
+   "n": 22,
+   "median_rho": 0.0055599823578805566,
+   "frac_sensitive": 0.5,
+   "signalling": false
+  },
+  {
+   "pathway": "Unclassified",
+   "n": 34,
+   "median_rho": 0.010216197448639473,
+   "frac_sensitive": 0.5,
+   "signalling": false
+  },
+  {
+   "pathway": "PI3K/MTOR signaling",
+   "n": 26,
+   "median_rho": 0.020654777073796773,
+   "frac_sensitive": 0.34615384615384615,
+   "signalling": true
+  },
+  {
+   "pathway": "RTK signaling",
+   "n": 12,
+   "median_rho": 0.033218974284898055,
+   "frac_sensitive": 0.4166666666666667,
+   "signalling": true
+  },
+  {
+   "pathway": "Cytoskeleton",
+   "n": 5,
+   "median_rho": 0.04201499144964986,
+   "frac_sensitive": 0.2,
+   "signalling": false
+  },
+  {
+   "pathway": "Protein stability and degradation",
+   "n": 9,
+   "median_rho": 0.05046429756139596,
+   "frac_sensitive": 0.2222222222222222,
+   "signalling": false
+  },
+  {
+   "pathway": "Chromatin other",
+   "n": 10,
+   "median_rho": 0.09337990877899802,
+   "frac_sensitive": 0.3,
+   "signalling": false
+  },
+  {
+   "pathway": "ABL signaling",
+   "n": 1,
+   "median_rho": 0.09518209687460281,
+   "frac_sensitive": 0.0,
+   "signalling": true
+  },
+  {
+   "pathway": "Genome integrity",
+   "n": 13,
+   "median_rho": 0.09797654799814487,
+   "frac_sensitive": 0.23076923076923078,
+   "signalling": false
+  },
+  {
+   "pathway": "DNA replication",
+   "n": 20,
+   "median_rho": 0.10572678763750809,
+   "frac_sensitive": 0.25,
+   "signalling": false
+  },
+  {
+   "pathway": "Apoptosis regulation",
+   "n": 13,
+   "median_rho": 0.11098969238347353,
+   "frac_sensitive": 0.23076923076923078,
+   "signalling": false
+  },
+  {
+   "pathway": "p53 pathway",
+   "n": 4,
+   "median_rho": 0.11637062429386776,
+   "frac_sensitive": 0.25,
+   "signalling": false
+  },
+  {
+   "pathway": "IGF1R signaling",
+   "n": 6,
+   "median_rho": 0.11664113817806801,
+   "frac_sensitive": 0.16666666666666666,
+   "signalling": true
+  },
+  {
+   "pathway": "Mitosis",
+   "n": 7,
+   "median_rho": 0.18068726723692902,
+   "frac_sensitive": 0.0,
+   "signalling": false
+  },
+  {
+   "pathway": "Cell cycle",
+   "n": 13,
+   "median_rho": 0.23793156481311908,
+   "frac_sensitive": 0.07692307692307693,
+   "signalling": false
+  }
+ ],
+ "C": {
+  "n_drugs": 152,
+  "spearman_coexp_vs_rho": 0.017913212537474944,
+  "p": 0.8266162476967778,
+  "null_median": -0.01730778017661174,
+  "null_ci": [
+   -0.19940663022983032,
+   0.17604603654603734
+  ],
+  "perm_p": 0.646,
+  "target_coexp": {
+   "SRC": 0.04123749610940959,
+   "EGFR": -0.0771933379445263,
+   "ERBB2": 0.014451814200884336,
+   "SYK": 0.08465829365237679,
+   "BRAF": 0.08347098316351435,
+   "MCL1": -0.3010532136402066,
+   "CDK1": 0.07438608311934666,
+   "PLK1": -0.1743611906726464,
+   "HDAC1": 0.2770751634771968
+  }
+ }
+}

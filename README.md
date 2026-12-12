@@ -19,9 +19,9 @@ and are listed under **Data sources** below.
 | `checkpoints/edge_list.csv` | The released directed network: 28,247 edges over 2,879 genes, with a `source` column giving the provenance of each edge (`discovered`, `TRRUST`, `pathway_*`, `crosstalk`). |
 | `checkpoints/*.json` | All numeric results reported in the text and supplement: degree structure, synthetic benchmarks, rank diagnostics, and the MSigDB hallmark enrichment test. |
 | `scripts/_build_cs_refs.py` | Builds the numbered reference list in order of first citation. |
-| `scripts/_compile_cs.py`, `scripts/_audit_cs.py` | Compile the manuscript and audit it (word counts, float order, page count, undefined citations). |
+| `scripts/_compile_cs.py`, `scripts/_audit_cs.py` | Compile the manuscript and audit it (word counts, float order, page count, undefined citations). These three belong to the earlier *Current Science* typesetting of the same work; they read `cs_main.tex` / `cs_supp.tex` and are kept for provenance. The Journal of Genetics files are built outside this package. |
 | `scripts/_bench_partition_notears.py` | Synthetic Erdős–Rényi benchmark: low-rank estimator vs explicit-adjacency methods. |
-| `scripts/validation/` | The thirteen external-validation and robustness analyses (see below). |
+| `scripts/validation/` | The fourteen external-validation, robustness and provenance analyses (see below). |
 | `validation_outputs/` | The raw console output of each validation script, as run. |
 
 ### Validation scripts
@@ -42,6 +42,7 @@ and are listed under **Data sources** below.
 | `step11_hnsc_clinical_correlates.py` | Section S14 — sub-site, extent and outcome of the core in TCGA-HNSC |
 | `step12_transcriptome_wide_correction.py` | Section S5 — the transcriptome-wide Benjamini–Hochberg correction, reported beside the network-scoped one |
 | `step13_oral_robustness.py` | Section S4 — sex composition and the Y-chromosome score, expression-level matching within deciles of mean expression, and the out-degree enrichment with every X-, Y- and mitochondrial gene removed |
+| `step15_edge_list_assembly.py` | Results, third transferability test — counts, from `edge_list.csv` itself, that back the claim that the 0/104 agreement with TRRUST v2 comes from the assembly: no ordered pair appears twice among the 28,247 edges, 742 gene pairs appear in both orientations, and the 104 shared gene pairs all carry the opposite arrow |
 
 ---
 

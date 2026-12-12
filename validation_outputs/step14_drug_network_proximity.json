@@ -1,0 +1,158 @@
+{
+ "core": [
+  "STAT1",
+  "JUN",
+  "FOSL1",
+  "RELA",
+  "CXCL8",
+  "CXCL10",
+  "MMP9",
+  "PTGS2",
+  "E2F1",
+  "ETS1"
+ ],
+ "params": {
+  "seed": 20261212,
+  "n_null_targets": 1000,
+  "n_null_cores": 200
+ },
+ "graph": {
+  "n_nodes": 2879,
+  "n_edges": 28247,
+  "n_reaching_core": 1949,
+  "n_direct_parents": 353,
+  "n_downstream": 2723
+ },
+ "n_drugs": {
+  "gdsc2": 286,
+  "gdsc1": 286
+ },
+ "H1": {
+  "n_both": 286,
+  "spearman_rho_2_vs_1": 0.9999948703414685,
+  "p": 0.0,
+  "sign_agreement": 1.0,
+  "named_drugs": [
+   {
+    "drug": "Dasatinib",
+    "rho_gdsc2": -0.2864233977165536,
+    "n_gdsc2": 699,
+    "rho_gdsc1": -0.2864233977165536,
+    "n_gdsc1": 699
+   },
+   {
+    "drug": "JNK Inhibitor VIII",
+    "rho_gdsc2": -0.22713272636325552,
+    "n_gdsc2": 692,
+    "rho_gdsc1": -0.22713272636325552,
+    "n_gdsc1": 692
+   },
+   {
+    "drug": "Gefitinib",
+    "rho_gdsc2": -0.19670759798762238,
+    "n_gdsc2": 696,
+    "rho_gdsc1": -0.19670759798762238,
+    "n_gdsc1": 696
+   },
+   {
+    "drug": "AZD3759",
+    "rho_gdsc2": -0.23452361419080378,
+    "n_gdsc2": 702,
+    "rho_gdsc1": -0.23452361419080378,
+    "n_gdsc1": 702
+   },
+   {
+    "drug": "Vorinostat",
+    "rho_gdsc2": 0.40614043917985,
+    "n_gdsc2": 697,
+    "rho_gdsc1": 0.40614043917985,
+    "n_gdsc1": 697
+   },
+   {
+    "drug": "Sabutoclax",
+    "rho_gdsc2": 0.3393359896855869,
+    "n_gdsc2": 646,
+    "rho_gdsc1": 0.3393359896855869,
+    "n_gdsc1": 646
+   },
+   {
+    "drug": "AZD5991",
+    "rho_gdsc2": 0.3499562500281466,
+    "n_gdsc2": 542,
+    "rho_gdsc1": 0.3499562500281466,
+    "n_gdsc1": 542
+   },
+   {
+    "drug": "Cisplatin",
+    "rho_gdsc2": 0.10911550336796379,
+    "n_gdsc2": 582,
+    "rho_gdsc1": 0.10911550336796379,
+    "n_gdsc1": 582
+   },
+   {
+    "drug": "Sorafenib",
+    "rho_gdsc2": 0.30683212848801256,
+    "n_gdsc2": 696,
+    "rho_gdsc1": 0.30683212848801256,
+    "n_gdsc1": 696
+   },
+   {
+    "drug": "Axitinib",
+    "rho_gdsc2": 0.3462352711229161,
+    "n_gdsc2": 698,
+    "rho_gdsc1": 0.3462352711229161,
+    "n_gdsc1": 698
+   }
+  ]
+ },
+ "mitotic": {
+  "n": 10,
+  "median_rho": 0.18907472729674368,
+  "others_median_rho": 0.06619105671862674
+ },
+ "H2": {
+  "n_drugs": 101,
+  "spearman_d_up_vs_rho": 0.05159106246553238,
+  "p_up": 0.6083910586384798,
+  "spearman_d_undirected_vs_rho": 0.18052333898919032,
+  "p_undirected": 0.07083597410194122,
+  "baseline_frac_sensitive": 0.31683168316831684,
+  "strata": [
+   {
+    "d_up": 1,
+    "n": 41,
+    "median_rho": 0.05733189089431616,
+    "frac_sensitive": 0.34146341463414637
+   },
+   {
+    "d_up": 2,
+    "n": 41,
+    "median_rho": 0.10555565615166905,
+    "frac_sensitive": 0.3170731707317073
+   },
+   {
+    "d_up": 3,
+    "n": 17,
+    "median_rho": 0.08777474048765425,
+    "frac_sensitive": 0.29411764705882354
+   }
+  ]
+ },
+ "H3": {
+  "nullA_n": 1000,
+  "nullA_median": 0.03239211526113358,
+  "nullA_ci": [
+   -0.11806414384685028,
+   0.18427723120936873
+  ],
+  "nullA_p": 0.028,
+  "nullB_n": 200,
+  "nullB_median": 0.14280527026995407,
+  "nullB_ci": [
+   0.04171991482470884,
+   0.18647202583464162
+  ],
+  "nullB_p": 0.375
+ },
+ "verdict": "drop"
+}

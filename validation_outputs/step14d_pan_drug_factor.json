@@ -1,0 +1,175 @@
+{
+ "pan_axis": {
+  "n_lines": 698,
+  "rho_overall": 0.3399647189068187,
+  "p": 2.4113866554159043e-20,
+  "within_lineage_median": 0.17978206667282298,
+  "within_lineage_frac_negative": 0.2727272727272727
+ },
+ "C_naive": {
+  "label": "naive rho",
+  "n_sig": 76,
+  "median_sig": -1.5504814504660935e-05,
+  "n_other": 210,
+  "median_other": 0.07057948813462464,
+  "diff": -0.0705949929491293,
+  "mwu_p": 0.0013143274347237925,
+  "perm_p": 0.006
+ },
+ "C_partial": {
+  "label": "partial rho",
+  "n_sig": 76,
+  "median_sig": -0.035878771644160395,
+  "n_other": 210,
+  "median_other": 0.0013011460845792284,
+  "diff": -0.037179917728739624,
+  "mwu_p": 0.0010372926077721765,
+  "perm_p": 0.004
+ },
+ "classes_partial": [
+  {
+   "pathway": "ERK MAPK signaling",
+   "signalling": true,
+   "n": 13,
+   "median_partial": -0.11861874379161705
+  },
+  {
+   "pathway": "JNK and p38 signaling",
+   "signalling": true,
+   "n": 2,
+   "median_partial": -0.07715984534082775
+  },
+  {
+   "pathway": "Protein stability and degradation",
+   "signalling": false,
+   "n": 9,
+   "median_partial": -0.07463976479171844
+  },
+  {
+   "pathway": "DNA replication",
+   "signalling": false,
+   "n": 20,
+   "median_partial": -0.07341737959619511
+  },
+  {
+   "pathway": "EGFR signaling",
+   "signalling": true,
+   "n": 7,
+   "median_partial": -0.06561800279042108
+  },
+  {
+   "pathway": "WNT signaling",
+   "signalling": true,
+   "n": 9,
+   "median_partial": -0.0499595879849891
+  },
+  {
+   "pathway": "PI3K/MTOR signaling",
+   "signalling": true,
+   "n": 26,
+   "median_partial": -0.03343140817046774
+  },
+  {
+   "pathway": "Apoptosis regulation",
+   "signalling": false,
+   "n": 13,
+   "median_partial": -0.021422623886846986
+  },
+  {
+   "pathway": "Other",
+   "signalling": false,
+   "n": 28,
+   "median_partial": -0.018613114939256596
+  },
+  {
+   "pathway": "Mitosis",
+   "signalling": false,
+   "n": 7,
+   "median_partial": -0.014166179856199192
+  },
+  {
+   "pathway": "Genome integrity",
+   "signalling": false,
+   "n": 13,
+   "median_partial": -0.012338412036283719
+  },
+  {
+   "pathway": "Other, kinases",
+   "signalling": false,
+   "n": 22,
+   "median_partial": -0.011312064133375689
+  },
+  {
+   "pathway": "Chromatin histone methylation",
+   "signalling": false,
+   "n": 12,
+   "median_partial": -0.005231708211185378
+  },
+  {
+   "pathway": "RTK signaling",
+   "signalling": true,
+   "n": 12,
+   "median_partial": 0.0015872292094352997
+  },
+  {
+   "pathway": "Metabolism",
+   "signalling": false,
+   "n": 6,
+   "median_partial": 0.005250760648497242
+  },
+  {
+   "pathway": "Cell cycle",
+   "signalling": false,
+   "n": 13,
+   "median_partial": 0.00800531795937328
+  },
+  {
+   "pathway": "Chromatin other",
+   "signalling": false,
+   "n": 10,
+   "median_partial": 0.009610152207285182
+  },
+  {
+   "pathway": "Unclassified",
+   "signalling": false,
+   "n": 34,
+   "median_partial": 0.0197670161208419
+  },
+  {
+   "pathway": "Cytoskeleton",
+   "signalling": false,
+   "n": 5,
+   "median_partial": 0.020481600929426816
+  },
+  {
+   "pathway": "Chromatin histone acetylation",
+   "signalling": false,
+   "n": 10,
+   "median_partial": 0.028973342544283152
+  },
+  {
+   "pathway": "p53 pathway",
+   "signalling": false,
+   "n": 4,
+   "median_partial": 0.031157826400599425
+  },
+  {
+   "pathway": "IGF1R signaling",
+   "signalling": true,
+   "n": 6,
+   "median_partial": 0.03728008161719694
+  },
+  {
+   "pathway": "ABL signaling",
+   "signalling": true,
+   "n": 1,
+   "median_partial": 0.044795475627001015
+  },
+  {
+   "pathway": "Hormone-related",
+   "signalling": false,
+   "n": 4,
+   "median_partial": 0.06296313086717631
+  }
+ ]
+}

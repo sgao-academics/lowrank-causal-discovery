@@ -1,0 +1,73 @@
+graph: 2879 nodes, 28247 directed edges
+edge provenance: {'discovered': np.int64(18972), 'TRRUST': np.int64(8427), 'pathway_*': np.int64(839), 'crosstalk': np.int64(9)}
+core genes present in graph: 10/10
+nodes that reach the core along edge direction: 1949 (67.7%)
+direct parents of the core (d_up == 1): 353
+core genes in DepMap expression: 10
+cell lines with a name key: 1684
+
+GDSC2: rows=178299 lines=701 drugs=286
+
+GDSC1: rows=178298 lines=701 drugs=286
+drugs with >=20 lines:  GDSC2=286  GDSC1=286
+
+=== H1  independent screen (GDSC1) replication ===
+drugs in both screens: 286
+Spearman(rho_GDSC2, rho_GDSC1) = +1.000  (p = 0.0e+00)
+sign agreement = 100.0%
+-- named drugs: GDSC2 vs GDSC1 --
+  Dasatinib                GDSC2 -0.286 (n=699)   GDSC1 -0.286 (n=699)  same sign
+  JNK Inhibitor VIII       GDSC2 -0.227 (n=692)   GDSC1 -0.227 (n=692)  same sign
+  Gefitinib                GDSC2 -0.197 (n=696)   GDSC1 -0.197 (n=696)  same sign
+  AZD3759                  GDSC2 -0.235 (n=702)   GDSC1 -0.235 (n=702)  same sign
+  Vorinostat               GDSC2 +0.406 (n=697)   GDSC1 +0.406 (n=697)  same sign
+  Sabutoclax               GDSC2 +0.339 (n=646)   GDSC1 +0.339 (n=646)  same sign
+  AZD5991                  GDSC2 +0.350 (n=542)   GDSC1 +0.350 (n=542)  same sign
+  Cisplatin                GDSC2 +0.109 (n=582)   GDSC1 +0.109 (n=582)  same sign
+  Sorafenib                GDSC2 +0.307 (n=696)   GDSC1 +0.307 (n=696)  same sign
+  Axitinib                 GDSC2 +0.346 (n=698)   GDSC1 +0.346 (n=698)  same sign
+
+=== H2  directed distance from drug target to the core ===
+drugs with >=1 target mapped into the network: 128 / 286
+drugs whose targets can reach the core at all: 101
+n=101 drugs; Spearman(d_up, rho_AUC) = +0.052  (p = 6.1e-01)   [>0 => closer upstream = more sensitive]
+robustness, undirected distance:      +0.181  (p = 7.1e-02)
+-- by upstream layer --
+  d_up = 1 : n= 41  median rho +0.057  sensitive (rho<0) 34%
+  d_up = 2 : n= 41  median rho +0.106  sensitive (rho<0) 32%
+  d_up = 3 : n= 17  median rho +0.088  sensitive (rho<0) 29%
+  (panel-wide baseline: 32% of drugs have rho<0)
+
+=== H3 null A: degree-matched random target sets (1000x) ===
+observed Spearman(undirected d, rho) = +0.181
+null median +0.032   95% interval [-0.118, +0.184]   empirical p = 0.028
+=== H3 null B: degree-matched random ten-gene cores (200x) ===
+null median +0.143   95% interval [+0.042, +0.186]   empirical p = 0.375
+
+=== descriptive: what the resistant end is made of ===
+-- 10 most sensitive --
+  Dasatinib                  rho -0.286  d_up 2  ABL, SRC, Ephrins, PDGFR, KIT
+  BDF00022089a               rho -0.245  d_up 3  BRPF1, BRPF2, BRPF3
+  AZD3759                    rho -0.235  d_up 2  EGFR
+  PFI3                       rho -0.212  d_up 2  Polybromo 1, SMARCA4, SMARCA2
+  Gefitinib                  rho -0.197  d_up 2  EGFR
+  PLX-4720                   rho -0.181  d_up 1  BRAF
+  Entospletinib              rho -0.155  d_up 3  SYK
+  IOX2                       rho -0.153  d_up 2  EGLN1
+  Sapitinib                  rho -0.148  d_up 2  EGFR, ERBB2, ERBB3
+  LY2109761                  rho -0.137  d_up 1  TGFB1
+-- 10 most resistant --
+  AZD5991                    rho +0.350  d_up 2  MCL1
+  Axitinib                   rho +0.346  d_up 2  PDGFR, KIT, VEGFR
+  Sabutoclax                 rho +0.339  d_up 2  BCL2,  BCL-XL,  BFL1, MCL1
+  Sorafenib                  rho +0.307  d_up 2  PDGFR, KIT, VEGFR, RAF
+  Dinaciclib                 rho +0.287  d_up 2  CDK1, CDK2, CDK5, CDK9
+  Daporinad                  rho +0.282  d_up 2  NAMPT
+  Entinostat                 rho +0.257  d_up 1  HDAC1, HDAC3
+  CT7033-2                   rho +0.252  d_up 2  KDM4A, KDM4C, KDM4E, KDM3A, KDM6B
+  Crizotinib                 rho +0.252  d_up 1  MET, ALK, ROS1
+  AZD5438                    rho +0.250  d_up 2  CDK2
+pathway-labelled mitosis/cell-cycle drugs: n=10, median rho +0.189 (others +0.066)
+
+=== verdict (criteria fixed before the run) ===
+H2/H3 FAIL -> drop the mechanistic sentence; keep only the drug-response fact.

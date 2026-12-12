@@ -1,0 +1,287 @@
+drug,n,rho,p,pathway,target,q,signalling,coexp
+Dasatinib,699,-0.2864,0.0000,"Other, kinases","ABL, SRC, Ephrins, PDGFR, KIT",0.0000,False,0.1488
+BDF00022089a,542,-0.2453,0.0000,Chromatin histone acetylation,"BRPF1, BRPF2, BRPF3",0.0000,False,0.1459
+LCL161,649,-0.2362,0.0000,Apoptosis regulation,"XIAP, IAP1, IAP2",0.0000,False,-0.0063
+AZD3759,702,-0.2345,0.0000,EGFR signaling,EGFR,0.0000,True,-0.0772
+glutathione,563,-0.2284,0.0000,Other,anti-oxidant proteins,0.0000,False,
+JNK Inhibitor VIII,692,-0.2271,0.0000,JNK and p38 signaling,JNK,0.0000,True,
+GSK2256098C,542,-0.2238,0.0000,Cytoskeleton,FAK1,0.0000,False,
+GSK626616AC,542,-0.2212,0.0000,"Other, kinases",DYRK1A,0.0000,False,0.1604
+615590,542,-0.2204,0.0000,Unclassified,nan,0.0000,False,
+SGC0946,691,-0.2143,0.0000,Chromatin histone methylation,DOT1L,0.0000,False,-0.1564
+PFI3,647,-0.2124,0.0000,Chromatin other,"Polybromo 1, SMARCA4, SMARCA2",0.0000,False,0.2517
+CCT007093,683,-0.2026,0.0000,Cell cycle,PPM1D,0.0000,False,0.1639
+123138,542,-0.2000,0.0000,Unclassified,nan,0.0000,False,
+CZC24832,647,-0.1981,0.0000,PI3K/MTOR signaling,PI3Kgamma,0.0000,True,
+Gefitinib,696,-0.1967,0.0000,EGFR signaling,EGFR,0.0000,True,-0.0772
+Picolinici-acid,646,-0.1898,0.0000,Other,Inflammatory related,0.0000,False,
+BDILV000379a,542,-0.1879,0.0000,Chromatin histone acetylation,"BAZ2A, BAZ2B",0.0000,False,0.1128
+VTP-B,565,-0.1875,0.0000,Unclassified,nan,0.0000,False,
+XAV939,649,-0.1873,0.0000,WNT signaling,"TNKS1, TNKS2",0.0000,True,0.2064
+L-Oxonoreleagnine,542,-0.1826,0.0000,Unclassified,nan,0.0001,False,
+PLX-4720,700,-0.1813,0.0000,ERK MAPK signaling,BRAF,0.0000,True,0.0835
+N-acetyl cysteine,568,-0.1787,0.0000,Metabolism,Metabolism,0.0001,False,
+SB216763,698,-0.1756,0.0000,WNT signaling,"GSK3A, GSK3B",0.0000,True,-0.0114
+LMB_AB2,542,-0.1735,0.0000,Unclassified,GADD34,0.0002,False,
+123829,542,-0.1685,0.0001,Unclassified,nan,0.0003,False,
+PD0325901,704,-0.1647,0.0000,ERK MAPK signaling,"MEK1, MEK2",0.0000,True,
+Trametinib,703,-0.1628,0.0000,ERK MAPK signaling,"MEK1, MEK2",0.0001,True,
+Zoledronate,542,-0.1628,0.0001,Other, ,0.0004,False,
+Tretinoin,135,-0.1627,0.0594,Other,Retinoic acid,0.0833,False,
+Refametinib,687,-0.1606,0.0000,ERK MAPK signaling,"MEK1, MEK2",0.0001,True,
+GSK-LSD1,542,-0.1605,0.0002,Chromatin histone methylation,KDM1,0.0005,False,
+Selumetinib,1234,-0.1579,0.0000,ERK MAPK signaling,"MEK1, MEK2",0.0000,True,
+MN-64,647,-0.1570,0.0001,WNT signaling,"TNKS1, TNKS2",0.0002,True,0.2064
+Entospletinib,647,-0.1550,0.0001,"Other, kinases",SYK,0.0002,False,0.0847
+IOX2,135,-0.1531,0.0763,Other,EGLN1,0.1039,False,0.1122
+729189,542,-0.1518,0.0004,Unclassified,nan,0.0011,False,
+Nelarabine,541,-0.1498,0.0005,DNA replication,nan,0.0012,False,
+BPD-00008900,570,-0.1484,0.0004,Other,nan,0.0010,False,
+Sapitinib,702,-0.1482,0.0001,EGFR signaling,"EGFR, ERBB2, ERBB3",0.0003,True,0.0780
+LY2109761,645,-0.1373,0.0005,Other,TGFB1,0.0012,False,0.1111
+IAP_5620,543,-0.1365,0.0014,Other,IAP,0.0032,False,
+SCH772984,701,-0.1334,0.0004,ERK MAPK signaling,"ERK1, ERK2",0.0011,True,
+N29087-69-1,570,-0.1318,0.0016,Unclassified,nan,0.0035,False,
+WIKI4,695,-0.1316,0.0005,WNT signaling,"TNKS1, TNKS2",0.0013,True,0.2064
+Gallibiscoquinazole,542,-0.1316,0.0021,Unclassified,nan,0.0044,False,
+EPZ5676,699,-0.1314,0.0005,Chromatin histone methylation,DOT1L,0.0013,False,-0.1564
+alpha-lipoic acid,568,-0.1304,0.0018,Metabolism,Metabolism,0.0040,False,
+SGC-CBP30,542,-0.1300,0.0024,Chromatin histone acetylation,"EP300, CBP",0.0050,False,0.0666
+AZD8186,696,-0.1298,0.0006,PI3K/MTOR signaling,"PI3Kalpha, PI3Kbeta",0.0015,True,
+Bleomycin,542,-0.1295,0.0025,DNA replication,dsDNA break induction,0.0051,False,
+Cyclophosphamide,696,-0.1281,0.0007,DNA replication,Alkylating agent,0.0017,False,
+Doramapimod,697,-0.1254,0.0009,JNK and p38 signaling,"p38, JNK2",0.0021,True,
+VTP-A,565,-0.1227,0.0035,Unclassified,nan,0.0067,False,
+GSK591,692,-0.1211,0.0014,Chromatin histone methylation,PMRT5,0.0032,False,
+ascorbate (vitamin C),563,-0.1188,0.0048,Other,anti-oxidant proteins,0.0087,False,
+720427,542,-0.1185,0.0057,Unclassified,nan,0.0100,False,
+LJI308,692,-0.1178,0.0019,PI3K/MTOR signaling,"RSK2, RSK1, RSK3",0.0041,True,
+Savolitinib,696,-0.1169,0.0020,RTK signaling,MET,0.0042,True,0.5300
+BIBR-1532,693,-0.1154,0.0023,Genome integrity,TERT,0.0048,False,-0.1135
+Sinularin,542,-0.1128,0.0086,Unclassified,nan,0.0141,False,
+IWP-2,649,-0.1112,0.0046,WNT signaling,PORCN,0.0084,True,0.0981
+Tanespimycin,689,-0.1110,0.0035,Protein stability and degradation,HSP90,0.0068,False,
+GDC0810,696,-0.1088,0.0040,Hormone-related,"ESR1, ESR2",0.0076,False,-0.1238
+Vismodegib,689,-0.1074,0.0048,Other,SMO,0.0087,False,0.0773
+AMG-319,691,-0.1050,0.0057,PI3K/MTOR signaling,PI3K (beta sparing),0.0100,True,
+GSK2578215A,696,-0.1039,0.0061,"Other, kinases",LRRK2,0.0104,False,0.3556
+ERK_2440,545,-0.1027,0.0165,ERK MAPK signaling,"ERK1,ERK2",0.0251,True,
+GSK343,1215,-0.1023,0.0004,Chromatin histone methylation,EZH2,0.0010,False,0.0452
+IRAK4_4710,545,-0.1021,0.0171,"Other, kinases",IRAK4,0.0259,False,0.4110
+GW441756,695,-0.1021,0.0071,RTK signaling,NTRK1,0.0119,True,0.1237
+Motesanib,689,-0.1007,0.0081,RTK signaling,"VEGFR, RET, KIT, PDGFR",0.0136,True,0.0171
+N27922-53-1,570,-0.0975,0.0198,Unclassified,nan,0.0297,False,
+Veliparib,689,-0.0975,0.0104,Genome integrity,"PARP1, PARP2",0.0167,False,0.1484
+Temozolomide,702,-0.0953,0.0116,DNA replication,DNA alkylating agent,0.0184,False,
+A-366,568,-0.0940,0.0251,Chromatin histone methylation,"EHMT1, EHMT2",0.0372,False,0.0733
+WEHI-539,698,-0.0933,0.0137,Apoptosis regulation,BCL-XL,0.0215,False,
+Avagacestat,694,-0.0932,0.0140,Other,"Amyloid beta20, Amyloid beta40",0.0219,False,
+KU-55933,697,-0.0926,0.0144,Genome integrity,ATM,0.0223,False,-0.0361
+Erlotinib,693,-0.0923,0.0151,EGFR signaling,EGFR,0.0232,True,-0.0772
+ERK_6604,545,-0.0853,0.0466,ERK MAPK signaling,"ERK1,ERK2",0.0660,True,
+RVX-208,647,-0.0821,0.0369,Chromatin other,BRD4,0.0536,False,0.1865
+THR-101,561,-0.0783,0.0639,PI3K/MTOR signaling,Mutant RAS,0.0883,True,
+THR-102,561,-0.0775,0.0668,PI3K/MTOR signaling,Mutant RAS,0.0918,True,
+AGI-5198,696,-0.0751,0.0478,Metabolism,IDH1 (R132H),0.0673,False,
+BDOCA000347a,542,-0.0714,0.0967,Chromatin histone acetylation,"BRPF1, BRPF2, BRPF3",0.1304,False,0.1459
+Dacarbazine,542,-0.0698,0.1045,Other,CP11A,0.1391,False,
+GSK3337463A,542,-0.0689,0.1090,"Other, kinases",NIK,0.1430,False,
+AZD6482,174,-0.0684,0.3696,PI3K/MTOR signaling,PI3Kbeta,0.4332,True,
+AZD1332,545,-0.0683,0.1115,RTK signaling,"NTRK1, NTRK2, NTRK3",0.1456,True,0.0468
+LMB_AB1,542,-0.0661,0.1245,Other,"ADRA1A, ADRB1",0.1604,False,0.1270
+GSK2801,542,-0.0641,0.1360,Chromatin other,nan,0.1729,False,
+741909,542,-0.0625,0.1465,Unclassified,nan,0.1838,False,
+SL0101,135,-0.0617,0.4771,"Other, kinases","RSK, AURKB, PIM1, PIM3",0.5372,False,0.2259
+EPZ004777,702,-0.0588,0.1193,Chromatin histone methylation,DOT1L,0.1551,False,-0.1564
+BMS-536924,696,-0.0553,0.1453,IGF1R signaling,"IGF1R, IR",0.1838,True,0.2370
+VX-11e,693,-0.0552,0.1465,ERK MAPK signaling,ERK2,0.1838,True,
+AGK2,683,-0.0534,0.1632,Chromatin histone acetylation,"BAZ2A, BAZ2B",0.2030,False,0.1128
+SB590885,686,-0.0407,0.2871,ERK MAPK signaling,BRAF,0.3436,True,0.0835
+MIRA-1,702,-0.0371,0.3259,p53 pathway,TP53,0.3851,False,-0.0266
+Dabrafenib,694,-0.0359,0.3453,ERK MAPK signaling,BRAF,0.4064,True,0.0835
+AZD1208,544,-0.0348,0.4179,"Other, kinases","PIM1, PIM2, PIM3",0.4797,False,0.0311
+GSK-LSD1-2HCl ,567,-0.0341,0.4179,Chromatin histone methylation,LSD1,0.4797,False,
+N30652-18-1,570,-0.0308,0.4632,Unclassified,nan,0.5257,False,
+Ruxolitinib,654,-0.0254,0.5166,"Other, kinases","JAK1, JAK2",0.5795,False,0.1299
+Rapamycin,690,-0.0224,0.5565,PI3K/MTOR signaling,MTORC1,0.6145,True,
+Fulvestrant,1242,-0.0177,0.5330,Hormone-related,ESR,0.5932,False,
+LMB_AB3,542,-0.0165,0.7017,Other,PPP1R15B,0.7516,False,-0.1863
+Bicalutamide,135,-0.0131,0.8798,Hormone-related,AR,0.9051,False,-0.0435
+Bortezomib,696,-0.0129,0.7340,Protein stability and degradation,Proteasome,0.7833,False,
+UMI-77,570,-0.0104,0.8050,Apoptosis regulation,MCL1,0.8437,False,-0.3011
+WZ4003,647,-0.0097,0.8054,"Other, kinases","NUAK1, NUAK2",0.8437,False,-0.0125
+Bleomycin (50 uM),561,-0.0081,0.8476,DNA replication,dsDNA break induction,0.8815,False,
+Staurosporine,704,-0.0076,0.8405,RTK signaling,Broad spectrum kinase inhibitor,0.8773,True,
+Ulixertinib,1265,-0.0071,0.7999,ERK MAPK signaling,"ERK1, ERK2",0.8437,True,
+765771,542,-0.0069,0.8727,Unclassified,nan,0.9011,False,
+Ibrutinib,644,-0.0036,0.9265,"Other, kinases",BTK,0.9430,False,-0.1651
+Acetalax,1084,-0.0028,0.9260,Unclassified,nan,0.9430,False,
+OSI-027,696,-0.0021,0.9557,PI3K/MTOR signaling,"MTORC1, MTORC2",0.9625,True,
+GSK2830371A,542,0.0006,0.9895,Other,PPM1D,0.9895,False,0.1639
+Romidepsin,542,0.0009,0.9828,Chromatin histone acetylation,"HDAC1, HDAC2, HDAC3, HDAC8",0.9862,False,0.0103
+Osimertinib,695,0.0027,0.9440,EGFR signaling,EGFR,0.9560,True,-0.0772
+THR-103,561,0.0029,0.9459,PI3K/MTOR signaling,Mutant RAS,0.9560,True,
+PD173074,703,0.0053,0.8876,RTK signaling,"FGFR1, FGFR2, FGFR3",0.9098,True,0.0090
+MIM1,570,0.0079,0.8514,Apoptosis regulation,MCL1,0.8823,False,-0.3011
+AT13148,692,0.0110,0.7733,PI3K/MTOR signaling,AKT1,0.8191,True,-0.0928
+Dactolisib,696,0.0118,0.7557,PI3K/MTOR signaling,"PI3K (class 1), MTORC1, MTORC2",0.8034,True,
+Bosutinib,689,0.0148,0.6989,"Other, kinases","SRC, ABL, TEC",0.7514,False,-0.0898
+GSK2830371,561,0.0178,0.6748,Other,WIP1,0.7283,False,
+GNE-317,684,0.0200,0.6019,PI3K/MTOR signaling,PI3Kalpha,0.6545,True,
+Temsirolimus,674,0.0213,0.5804,PI3K/MTOR signaling,MTOR,0.6360,True,0.0105
+743380,542,0.0233,0.5890,Unclassified,nan,0.6430,False,
+Ribociclib,696,0.0241,0.5259,Cell cycle,"CDK4, CDK6",0.5876,False,0.2499
+GSK2276186C,542,0.0260,0.5456,"Other, kinases","JAK1, JAK2, JAK3",0.6048,False,0.0992
+Alpelisib,702,0.0274,0.4678,PI3K/MTOR signaling,PI3Kalpha,0.5288,True,
+PFI-1,691,0.0288,0.4493,Chromatin other,BRD4,0.5120,False,0.1865
+Pictilisib,703,0.0305,0.4193,PI3K/MTOR signaling,PI3K (class 1),0.4797,True,
+Lapatinib,702,0.0316,0.4027,EGFR signaling,"EGFR, ERBB2",0.4663,True,-0.0314
+Lenalidomide,689,0.0341,0.3720,Protein stability and degradation,CRBN,0.4342,False,0.4755
+BDP-00009066,570,0.0369,0.3789,Cytoskeleton,MRCKB_HUMAN,0.4405,False,
+GSK1904529A,702,0.0384,0.3101,IGF1R signaling,"IGF1R, IR",0.3695,True,0.2370
+EHT-1864,685,0.0420,0.2722,Cytoskeleton,"RAC1, RAC2, RAC3",0.3270,False,0.0396
+AZD2014,545,0.0425,0.3220,PI3K/MTOR signaling,"mTORC1, mTORC2",0.3821,True,
+CCT-018159,135,0.0428,0.6224,Protein stability and degradation,HSP90,0.6743,False,
+AZ6102,693,0.0496,0.1923,WNT signaling,"TNKS1, TNKS2",0.2350,True,0.2064
+MG-132,705,0.0505,0.1808,Protein stability and degradation,"Proteasome, CAPN1",0.2228,False,0.3849
+CHIR-99021,135,0.0507,0.5590,WNT signaling,"GSK3A, GSK3B",0.6149,True,-0.0114
+150412,542,0.0512,0.2340,Unclassified,nan,0.2823,False,
+Taselisib,702,0.0519,0.1698,PI3K/MTOR signaling,PI3K (beta sparing),0.2102,True,
+Luminespib,702,0.0531,0.1603,Protein stability and degradation,HSP90,0.2002,False,
+AZD8055,572,0.0533,0.2034,PI3K/MTOR signaling,"MTORC1, MTORC2",0.2465,True,
+ICL-SIRT078,568,0.0549,0.1912,Other,SIR2,0.2347,False,
+JAK1_8709,545,0.0552,0.1983,"Other, kinases",JAK1,0.2413,False,0.2011
+Olaparib,703,0.0573,0.1289,Genome integrity,"PARP1, PARP2",0.1653,False,0.1484
+GSK2606414,642,0.0599,0.1297,Metabolism,PERK,0.1656,False,
+AZD4547,698,0.0611,0.1068,RTK signaling,"FGFR1, FGFR2, FGFR3",0.1414,True,0.0090
+Cediranib,696,0.0616,0.1045,RTK signaling,"VEGFR, FLT1, FLT2, FLT3, FLT4, KIT, PDGFRB",0.1391,True,0.1521
+Rucaparib,688,0.0628,0.0998,Genome integrity,"PARP1, PARP2",0.1340,False,0.1484
+OF-1,647,0.0633,0.1080,Chromatin histone acetylation,"BRPF1B, BRPF2",0.1423,False,
+Dactinomycin,1222,0.0640,0.0252,Other,RNA polymerase,0.0372,False,
+Topotecan,542,0.0662,0.1238,DNA replication,TOP1,0.1602,False,0.0325
+Tamoxifen,696,0.0694,0.0672,Hormone-related,ESR1,0.0920,False,-0.1272
+Fludarabine,542,0.0717,0.0952,DNA replication,Antimetabolite,0.1291,False,
+NU7441,687,0.0770,0.0438,Genome integrity,DNAPK,0.0629,False,
+Bromosporine,542,0.0799,0.0631,Chromatin other,"CECR2, BRD2, BRD4, BRD9",0.0876,False,0.1509
+GSK2110183B,542,0.0804,0.0613,PI3K/MTOR signaling,"AKT1, AKT2, AKT3",0.0855,True,0.1161
+PRT062607,647,0.0807,0.0403,"Other, kinases",SYK,0.0582,False,0.0847
+SN-38,695,0.0878,0.0207,DNA replication,TOP1,0.0308,False,0.0325
+630600,542,0.0902,0.0358,Unclassified,nan,0.0523,False,
+VSP34_8731,545,0.0902,0.0353,Other,VSP34,0.0518,False,
+AZD5363,696,0.0918,0.0154,"Other, kinases","AKT1, AKT2, AKT3, ROCK2",0.0236,False,0.1285
+Ipatasertib,696,0.0929,0.0142,PI3K/MTOR signaling,"AKT1, AKT, AKT3",0.0221,True,0.1917
+Nilotinib,694,0.0952,0.0121,ABL signaling,ABL,0.0192,True,
+Talazoparib,695,0.0980,0.0098,Genome integrity,"PARP1, PARP2",0.0158,False,0.1484
+Paclitaxel,696,0.0985,0.0093,Mitosis,Microtubule stabiliser,0.0153,False,
+AZD5582,641,0.1039,0.0085,Apoptosis regulation,"XIAP, cIAP",0.0140,False,-0.0063
+Camptothecin,704,0.1047,0.0054,DNA replication,TOP1,0.0096,False,0.0325
+Obatoclax Mesylate,594,0.1056,0.0100,Apoptosis regulation,"BCL2, BCL-XL, BCL-W, MCL1",0.0161,False,-0.0017
+Pyridostatin,692,0.1056,0.0054,DNA replication,G-quadruplex stabiliser,0.0096,False,
+Methotrexate,646,0.1059,0.0071,DNA replication,Antimetabolite,0.0119,False,
+NVP-ADW742,696,0.1059,0.0052,IGF1R signaling,IGF1R,0.0093,True,0.2370
+I-BET-762,647,0.1069,0.0065,Chromatin other,"BRD2, BRD3, BRD4",0.0111,False,0.1249
+AZD7762,699,0.1083,0.0041,Cell cycle,"CHEK1, CHEK2",0.0077,False,0.2725
+P22077,696,0.1088,0.0041,Protein stability and degradation,"USP7, USP47",0.0076,False,0.0110
+Cisplatin,582,0.1091,0.0084,DNA replication,DNA crosslinker,0.0140,False,
+Nutlin-3a (-),704,0.1101,0.0034,p53 pathway,MDM2,0.0067,False,0.5069
+Sepantronium bromide,696,0.1110,0.0034,Apoptosis regulation,BIRC5,0.0066,False,0.2876
+MK-8776,692,0.1125,0.0030,Cell cycle,"CHEK1, CHEK2, CDK2",0.0061,False,0.1496
+Gemcitabine,701,0.1133,0.0027,DNA replication,Pyrimidine antimetabolite,0.0053,False,
+Docetaxel,1210,0.1137,0.0001,Mitosis,Microtubule stabiliser,0.0002,False,
+I-BRD9,696,0.1139,0.0026,Chromatin other,BRD9,0.0053,False,0.2074
+PCI-34051,647,0.1140,0.0037,Chromatin histone acetylation,"HDAC8, HDAC6, HDAC1",0.0071,False,0.0435
+Afatinib,702,0.1159,0.0021,EGFR signaling,"EGFR, ERBB2",0.0044,True,-0.0314
+ULK1_4989,544,0.1178,0.0060,"Other, kinases",ULK1,0.0103,False,-0.0429
+TW 37,280,0.1202,0.0444,Apoptosis regulation,"BCL2, BCL-XL, MCL1",0.0632,False,-0.0017
+PRIMA-1MET,650,0.1226,0.0017,p53 pathway,TP53 activation,0.0038,False,
+CPI-637,568,0.1230,0.0033,Chromatin histone methylation,EP300,0.0066,False,0.0666
+LMP744,542,0.1242,0.0038,DNA replication,TOP1,0.0071,False,0.0325
+OTX015,647,0.1255,0.0014,Chromatin other,"BRD2, BRD3, BRD4",0.0031,False,0.1249
+Niraparib,650,0.1259,0.0013,Genome integrity,"PARP1, PARP2",0.0029,False,0.1484
+Leflunomide,650,0.1261,0.0013,DNA replication,Pyrimidine synthesis inhibitor,0.0029,False,
+Linsitinib,703,0.1274,0.0007,IGF1R signaling,IGF1R,0.0017,True,0.2370
+UNC0379,568,0.1296,0.0020,Chromatin histone methylation,SETD8,0.0042,False,
+VE821,689,0.1297,0.0006,Genome integrity,ATR,0.0016,False,0.1214
+AZ960,650,0.1304,0.0009,"Other, kinases","JAK2, JAK3",0.0020,False,0.0483
+Venetoclax,696,0.1331,0.0004,Apoptosis regulation,BCL2,0.0011,False,0.2976
+Irinotecan,702,0.1343,0.0004,DNA replication,TOP1,0.0010,False,0.0325
+UNC0638,562,0.1355,0.0013,Chromatin histone methylation,"G9A, GLP",0.0029,False,
+Wnt-C59,647,0.1362,0.0005,WNT signaling,PORCN,0.0013,True,0.0981
+Afuresertib,696,0.1378,0.0003,PI3K/MTOR signaling,"AKT1, AKT2, AKT3",0.0008,True,0.1161
+Uprosertib,1218,0.1390,0.0000,PI3K/MTOR signaling,"AKT1, AKT2, AKT3",0.0000,True,0.1161
+776928,541,0.1402,0.0011,Unclassified,nan,0.0025,False,
+Mycophenolic acid,565,0.1405,0.0008,Unclassified,nan,0.0019,False,
+HKMTI-1-005,569,0.1413,0.0007,Unclassified,nan,0.0017,False,
+AZD6738,696,0.1421,0.0002,Genome integrity,ATR,0.0005,False,0.1214
+Dihydrorotenone,541,0.1438,0.0008,Unclassified,nan,0.0019,False,
+JAK_8517,545,0.1451,0.0007,"Other, kinases","JAK1, JAK2",0.0017,False,0.1299
+KRAS (G12C) Inhibitor-12,647,0.1518,0.0001,ERK MAPK signaling,KRAS (G12C),0.0003,True,
+PF-4708671,175,0.1525,0.0440,PI3K/MTOR signaling,S6K1,0.0629,True,
+Mitoxantrone,542,0.1533,0.0003,DNA replication,TOP2,0.0010,False,
+Foretinib,693,0.1560,0.0000,RTK signaling,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",0.0001,True,0.1403
+5-Fluorouracil,704,0.1570,0.0000,Other,Antimetabolite (DNA & RNA),0.0001,False,
+ABT737,695,0.1570,0.0000,Apoptosis regulation,"BCL2, BCL-XL,  BCL-W, BCL-B, BFL1",0.0001,False,0.2976
+Teniposide,542,0.1573,0.0002,DNA replication,nan,0.0007,False,
+LGK974,701,0.1607,0.0000,WNT signaling,PORCN,0.0001,True,0.0981
+Cytarabine,570,0.1625,0.0001,Other,Antimetabolite,0.0003,False,
+Serdemetan,689,0.1640,0.0000,p53 pathway,MDM2,0.0001,False,0.5069
+Schweinfurthin A,541,0.1647,0.0001,Unclassified,nan,0.0004,False,
+Buparlisib,696,0.1727,0.0000,PI3K/MTOR signaling,"PI3Kalpha, PI3Kdelta, PI3Kbeta, PI3Kgamma",0.0000,True,
+VE-822,647,0.1733,0.0000,Genome integrity,ATR,0.0000,False,0.1214
+IGF1R_3801,544,0.1750,0.0000,IGF1R signaling,IGFR1,0.0001,True,
+Tozasertib,175,0.1768,0.0192,Mitosis,"AURKA, AURKB, AURKC, others",0.0290,False,0.1330
+Epirubicin,696,0.1772,0.0000,DNA replication,Anthracycline,0.0000,False,
+MK-2206,704,0.1779,0.0000,PI3K/MTOR signaling,"AKT1, AKT2",0.0000,True,-0.0639
+Telomerase Inhibitor IX,696,0.1804,0.0000,Genome integrity,Telomerase,0.0000,False,
+ZM447439,687,0.1807,0.0000,Mitosis,"AURKA, AURKB",0.0000,False,0.1950
+50869,542,0.1813,0.0000,Unclassified,nan,0.0001,False,
+Navitoclax,703,0.1837,0.0000,Apoptosis regulation,"BCL2, BCL-XL, BCL-W",0.0000,False,0.2976
+Pevonedistat,695,0.1860,0.0000,Other,NAE,0.0000,False,
+ML323,644,0.1882,0.0000,Protein stability and degradation,"USP1, UAF1",0.0000,False,0.0663
+AZD5153,545,0.1883,0.0000,Chromatin other,BRD4,0.0000,False,0.1865
+BEN,542,0.1889,0.0000,Unclassified,nan,0.0000,False,
+5-azacytidine,567,0.1908,0.0000,Other,DNA methyltransferases,0.0000,False,
+AGI-6780,646,0.1923,0.0000,Metabolism,IDH2 R140Q mutant,0.0000,False,
+N25720-51-A1,570,0.1924,0.0000,Unclassified,nan,0.0000,False,
+PAK_5339,544,0.1966,0.0000,Cytoskeleton,"PAK1, PAK2",0.0000,False,-0.0614
+BMS-754807,689,0.1968,0.0000,IGF1R signaling,"IGF1R, IR",0.0000,True,0.2370
+Alisertib,689,0.1975,0.0000,Mitosis,AURKA,0.0000,False,-0.0376
+SB505124,169,0.1977,0.0100,RTK signaling,"TGFBR1, ACVR1B, ACVR1C",0.0161,True,0.0638
+Palbociclib,704,0.1977,0.0000,Cell cycle,"CDK4, CDK6",0.0000,False,0.2499
+Mirin,650,0.2001,0.0000,Genome integrity,MRE11,0.0000,False,0.0948
+BMS-345541,649,0.2058,0.0000,Other,"IKK-1, IKK-2",0.0000,False,
+Remodelin,293,0.2233,0.0001,Unclassified,nan,0.0004,False,
+JQ1,689,0.2235,0.0000,Chromatin other,"BRD2, BRD3, BRD4, BRDT",0.0000,False,0.0263
+TAF1_5496,544,0.2269,0.0000,Other,TAF1,0.0000,False,-0.1010
+Elephantin,542,0.2276,0.0000,Unclassified,nan,0.0000,False,
+667880,542,0.2298,0.0000,Unclassified,nan,0.0000,False,
+BX795,135,0.2321,0.0067,"Other, kinases","TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC",0.0115,False,0.1955
+Podophyllotoxin bromide,542,0.2326,0.0000,Unclassified,nan,0.0000,False,
+Wee1 Inhibitor,695,0.2360,0.0000,Cell cycle,"WEE1, CHEK1",0.0000,False,-0.0244
+MK-1775,703,0.2379,0.0000,Cell cycle,"WEE1, PLK1",0.0000,False,-0.1856
+Vinorelbine,694,0.2390,0.0000,Mitosis,Microtubule destabiliser,0.0000,False,
+Elesclomol,135,0.2392,0.0052,Protein stability and degradation,HSP90,0.0093,False,
+Piperlongumine,135,0.2436,0.0044,Other,Induces reactive oxygen species,0.0081,False,
+YK-4-279,696,0.2453,0.0000,Other,RNA helicase A,0.0000,False,
+RO-3306,697,0.2453,0.0000,Cell cycle,CDK1,0.0000,False,0.0744
+Vinblastine,568,0.2489,0.0000,Mitosis,Microtubule destabiliser,0.0000,False,
+AZD5438,545,0.2505,0.0000,Cell cycle,CDK2,0.0000,False,-0.0963
+Crizotinib,702,0.2519,0.0000,RTK signaling,"MET, ALK, ROS1",0.0000,True,0.1057
+CT7033-2,568,0.2525,0.0000,Chromatin histone methylation,"KDM4A, KDM4C, KDM4E, KDM3A, KDM6B",0.0000,False,0.0775
+Lestaurtinib,688,0.2532,0.0000,"Other, kinases","FLT3, JAK2, NTRK1, NTRK2, NTRK3",0.0000,False,0.0867
+Entinostat,651,0.2571,0.0000,Chromatin histone acetylation,"HDAC1, HDAC3",0.0000,False,0.1103
+GSK269962A,175,0.2654,0.0004,Cytoskeleton,"ROCK1, ROCK2",0.0010,False,0.1486
+Oxaliplatin,1245,0.2656,0.0000,DNA replication,DNA alkylating agent,0.0000,False,
+Daporinad,409,0.2818,0.0000,Metabolism,NAMPT,0.0000,False,0.1584
+CDK9_5038,545,0.2821,0.0000,Cell cycle,CDK9,0.0000,False,-0.0716
+CDK9_5576,545,0.2866,0.0000,Cell cycle,CDK9,0.0000,False,-0.0716
+Dinaciclib,646,0.2872,0.0000,Cell cycle,"CDK1, CDK2, CDK5, CDK9",0.0000,False,-0.0064
+BI-2536,667,0.2917,0.0000,Cell cycle,"PLK1, PLK2, PLK3",0.0000,False,-0.0947
+PBD-288,568,0.3052,0.0000,Unclassified,nan,0.0000,False,
+Sorafenib,696,0.3068,0.0000,"Other, kinases","PDGFR, KIT, VEGFR, RAF",0.0000,False,0.2563
+Eg5_9814,542,0.3201,0.0000,Other,KSP11,0.0000,False,
+POMHEX,568,0.3304,0.0000,Unclassified,nan,0.0000,False,
+Sabutoclax,646,0.3393,0.0000,Apoptosis regulation,"BCL2,  BCL-XL,  BFL1, MCL1",0.0000,False,-0.0017
+Axitinib,698,0.3462,0.0000,RTK signaling,"PDGFR, KIT, VEGFR",0.0000,True,0.2563
+AZD5991,542,0.3500,0.0000,Apoptosis regulation,MCL1,0.0000,False,-0.3011
+Vorinostat,697,0.4061,0.0000,Chromatin histone acetylation,"HDAC inhibitor Class I, IIa, IIb, IV",0.0000,False,

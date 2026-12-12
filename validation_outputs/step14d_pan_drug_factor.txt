@@ -1,0 +1,55 @@
+matched records: 178299, lines: 701, drugs: 286
+
+=== 1. pan-drug sensitivity axis (mean per-drug Z_SCORE per line) ===
+lines with >=100 drugs measured: 698
+Spearman(core score, pan-drug index) = +0.340  (p = 2.4e-20)
+  -> 12% of the variance in per-line average drug response is shared with the core score
+within-lineage: 22 lineages, median rho +0.180, 27% negative
+
+=== 2. drug-specific component: partial Spearman given the axis ===
+records usable for partialling: 178174
+drugs: 286 ; median naive rho +0.045 -> median partial rho -0.009
+Spearman(naive, partial) across drugs = +0.546
+
+=== 3. pathway-class contrast on the drug-specific component ===
+naive rho                signalling n=76 -0.000 | other n=210 +0.071 | diff -0.071  MWU p=1.31e-03 perm p=0.0060
+partial rho              signalling n=76 -0.036 | other n=210 +0.001 | diff -0.037  MWU p=1.04e-03 perm p=0.0040
+
+=== 4. named drugs ===
+  Dasatinib                naive -0.289   partial -0.296   n=698
+  JNK Inhibitor VIII       naive -0.226   partial -0.119   n=691
+  Gefitinib                naive -0.197   partial -0.085   n=696
+  AZD3759                  naive -0.236   partial -0.114   n=701
+  Sapitinib                naive -0.149   partial -0.080   n=701
+  PLX-4720                 naive -0.181   partial -0.192   n=700
+  Vorinostat               naive +0.409   partial +0.280   n=696
+  Sabutoclax               naive +0.339   partial +0.161   n=646
+  AZD5991                  naive +0.350   partial +0.230   n=542
+  Axitinib                 naive +0.348   partial +0.213   n=696
+  Dinaciclib               naive +0.287   partial +0.025   n=646
+
+-- class medians, drug-specific component --
+  ERK MAPK signaling               SIG  n=13  median partial -0.119
+  JNK and p38 signaling            SIG  n= 2  median partial -0.077
+  Protein stability and degradation      n= 9  median partial -0.075
+  DNA replication                       n=20  median partial -0.073
+  EGFR signaling                   SIG  n= 7  median partial -0.066
+  WNT signaling                    SIG  n= 9  median partial -0.050
+  PI3K/MTOR signaling              SIG  n=26  median partial -0.033
+  Apoptosis regulation                  n=13  median partial -0.021
+  Other                                 n=28  median partial -0.019
+  Mitosis                               n= 7  median partial -0.014
+  Genome integrity                      n=13  median partial -0.012
+  Other, kinases                        n=22  median partial -0.011
+  Chromatin histone methylation         n=12  median partial -0.005
+  RTK signaling                    SIG  n=12  median partial +0.002
+  Metabolism                            n= 6  median partial +0.005
+  Cell cycle                            n=13  median partial +0.008
+  Chromatin other                       n=10  median partial +0.010
+  Unclassified                          n=34  median partial +0.020
+  Cytoskeleton                          n= 5  median partial +0.020
+  Chromatin histone acetylation         n=10  median partial +0.029
+  p53 pathway                           n= 4  median partial +0.031
+  IGF1R signaling                  SIG  n= 6  median partial +0.037
+  ABL signaling                    SIG  n= 1  median partial +0.045
+  Hormone-related                       n= 4  median partial +0.063

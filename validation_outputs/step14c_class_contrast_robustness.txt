@@ -1,0 +1,42 @@
+drugs: 286   with a lineage-adjusted rho: 286
+
+=== 1. promiscuity confound ===
+Spearman(n annotated targets, rho) = +0.112  (p = 5.9e-02)
+median targets: signalling 2, other 1
+-- class contrast inside promiscuity strata (targets 1 / 2-3 / >=4) --
+  k=1   signalling n=34 median -0.015 | other n=109 median +0.064 | diff -0.079  p=0.016
+  k=2-3 signalling n=38 median +0.002 | other n= 47 median +0.098 | diff -0.096  p=0.013
+  k>=4  signalling n= 4 median +0.109 | other n= 16 median +0.200 | diff -0.091  p=0.089
+after removing the linear target-count trend: diff -0.089  p=0.000
+
+=== 2. lineage confound ===
+panel rho median +0.046 vs lineage-adjusted +0.479; Spearman between them +0.771
+lineage-adjusted rho           signalling n=76 median +0.468 | other n=210 median +0.480 | diff -0.012  MWU p=5.50e-02  perm p=0.0500
+-- sanity: the original contrast, on the same subset --
+unadjusted rho (subset)        signalling n=76 median +0.000 | other n=210 median +0.071 | diff -0.070  MWU p=1.36e-03  perm p=0.0064
+
+-- class medians, lineage-adjusted --
+  ERK MAPK signaling               SIG  n=13  median adj +0.438
+  WNT signaling                    SIG  n= 9  median adj +0.443
+  JNK and p38 signaling            SIG  n= 2  median adj +0.443
+  EGFR signaling                   SIG  n= 7  median adj +0.452
+  Chromatin histone methylation         n=12  median adj +0.459
+  Protein stability and degradation      n= 9  median adj +0.462
+  Apoptosis regulation                  n=13  median adj +0.469
+  Other                                 n=28  median adj +0.469
+  DNA replication                       n=20  median adj +0.471
+  Chromatin histone acetylation         n=10  median adj +0.472
+  Cytoskeleton                          n= 5  median adj +0.473
+  Hormone-related                       n= 4  median adj +0.475
+  Genome integrity                      n=13  median adj +0.481
+  Unclassified                          n=34  median adj +0.482
+  PI3K/MTOR signaling              SIG  n=26  median adj +0.483
+  Chromatin other                       n=10  median adj +0.483
+  Other, kinases                        n=22  median adj +0.488
+  Metabolism                            n= 6  median adj +0.488
+  RTK signaling                    SIG  n=12  median adj +0.488
+  ABL signaling                    SIG  n= 1  median adj +0.491
+  p53 pathway                           n= 4  median adj +0.492
+  IGF1R signaling                  SIG  n= 6  median adj +0.512
+  Mitosis                               n= 7  median adj +0.520
+  Cell cycle                            n=13  median adj +0.534
